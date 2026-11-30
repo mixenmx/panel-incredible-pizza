@@ -431,17 +431,6 @@
     "estado": "aprobada"
   },
   {
-    "id": "2026-11-27-aviso-sabado-5-apertura-2pm",
-    "fecha": "2026-11-27",
-    "hora": "18:00",
-    "red": "Facebook / Instagram",
-    "formato": "Post",
-    "titulo": "Aviso: sábado 5 de diciembre abrimos a las 2:00 pm",
-    "copy": "📢 ¡Aviso navideño!\n\nEl sábado 5 de diciembre abrimos a las 2:00 pm. Te esperamos con todo listo para jugar 🎄🎮\n\nEl resto del fin de semana, nuestro horario de siempre: sábado y domingo de 12:00 a 8:00 pm.\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua",
-    "imagen": "piezas/2026-11-27-aviso-sabado-5-apertura-2pm.jpg",
-    "estado": "por aprobar"
-  },
-  {
     "id": "2026-11-28-buen-mes-ultimo-fin",
     "fecha": "2026-11-28",
     "hora": "10:00",
@@ -462,6 +451,17 @@
     "copy": "Diciembre trae vacaciones, posadas y… ¡cumpleaños! 🎂🎄\n\nAparta ya la fecha de su fiesta en Incredible: animador incluido, buffet y juegos, opción Glow Party, desde 15 invitados 🎉\n\nAgenda tu fiesta por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#IncrediblePizzaChihuahua #CumpleañosIncredible #FiestasInfantiles #Chihuahua #CumpleañosChihuahua #DiversiónEnFamilia",
     "imagen": "piezas/2026-11-30-cumpleanos-diciembre.jpg",
     "estado": "aprobada"
+  },
+  {
+    "id": "2026-11-30-aviso-sabado-5-apertura-2pm",
+    "fecha": "2026-11-30",
+    "hora": "18:00",
+    "red": "Facebook / Instagram",
+    "formato": "Post",
+    "titulo": "Aviso: sábado 5 de diciembre abrimos a las 2:00 pm",
+    "copy": "📢 ¡Aviso navideño!\n\nEl sábado 5 de diciembre abrimos a las 2:00 pm. Te esperamos con todo listo para jugar 🎄🎮\n\nEl resto del fin de semana, nuestro horario de siempre: sábado y domingo de 12:00 a 8:00 pm.\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua",
+    "imagen": "piezas/2026-11-30-aviso-sabado-5-apertura-2pm.jpg",
+    "estado": "por aprobar"
   },
   {
     "id": "2026-12-01-cambio-cover-posadas",
