@@ -343,6 +343,17 @@
     "estado": "aprobada"
   },
   {
+    "id": "2026-11-19-nueva-mision",
+    "fecha": "2026-11-19",
+    "hora": "17:40",
+    "red": "Facebook / Instagram",
+    "formato": "Post",
+    "titulo": "Nueva misión desbloqueada (modo familia)",
+    "copy": "Esperamos años por este lanzamiento… y por fin llegó el día. 🎮🌴\nNueva misión desbloqueada: reunir a tu crew, robarte el buffet completo y escapar en go kart. 🍕🏎️\nSin trucos, sin trampas, puro modo historia en familia.\n📍 Incredible Pizza Chihuahua\n#IncrediblePizzaChihuahua #NuevaMisión #ModoFamilia",
+    "imagen": "piezas/2026-11-19-nueva-mision.jpg",
+    "estado": "aprobada"
+  },
+  {
     "id": "2026-11-20-el-plan-del-viernes",
     "fecha": "2026-11-20",
     "hora": "10:00",
@@ -473,15 +484,15 @@
     "imagen": "piezas/2026-12-01-cambio-cover-posadas.jpg"
   },
   {
-    "id": "2026-12-01-llego-diciembre-collage",
+    "id": "2026-12-01-reel-roni-sale-del-hielo",
     "fecha": "2026-12-01",
-    "hora": "10:00",
+    "hora": "11:00",
     "red": "Facebook / Instagram",
-    "formato": "Post",
-    "titulo": "¡Llegó la Navidad Incredible! (Semana 1 · retro años 60)",
-    "copy": "¡Llegó diciembre y con él la Navidad Incredible! 🎄✨\n\nPeperroni ya está listo: buffet ilimitado, +100 juegos, Go Karts y realidad virtual para disfrutar en familia toda la temporada.\n\n¿Con quién vienes primero? 👇\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #Diciembre",
-    "imagen": "piezas/2026-12-01-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "formato": "Reel",
+    "titulo": "Roni sale del hielo: arrancan las Navidades Incredible",
+    "copy": "Lo tuvimos 11 meses en el hielo… y justo hoy, 1 de diciembre, Roni se descongeló solito 🧊➡️🎅\n\nYa se estiró, ya se puso el gorro y ya anda preguntando dónde está la pizza. Las Navidades Incredible oficialmente arrancaron ✨\n\nVen a calentar motores con +100 juegos, VR y Go Karts, y recupera el calorcito con buffet de pizza, pasta, ensaladas y postres. Aquí nadie se queda con hambre… ni congelado 🍕🎄\n\n🕐 Lunes a viernes de 1:00 a 8:00 pm, sábado y domingo de 12:00 a 8:00 pm.\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#IncrediblePizzaChihuahua #NavidadIncredible #Navidad #Chihuahua #PlanesEnChihuahua #DiversiónEnFamilia",
+    "imagen": "piezas/2026-12-01-reel-roni-sale-del-hielo.jpg",
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-02-posadas-comic",
@@ -492,7 +503,7 @@
     "titulo": "Tu posada, en Incredible (Semana 1 · retro años 60)",
     "copy": "¿Te tocó organizar la posada? 😅 No te preocupes: ¡nosotros nos encargamos de todo! 🎉\n\nPosadas Incredibles para empresas, familias y amigos: buffet ilimitado, +100 juegos, espacios privados y facturación.\n\nCotiza la tuya por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #PosadasIncredibles",
     "imagen": "piezas/2026-12-02-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-03-cumple-en-navidad-60s",
@@ -503,7 +514,7 @@
     "titulo": "¿Cumple en Navidad? (Semana 1 · retro años 60)",
     "copy": "¿Cumple en Navidad? 🎂🎄 Entre posadas y vacaciones, la fecha vuela… ¡apártala ya!\n\nAnimador incluido, buffet y juegos, desde 15 invitados. Nosotros nos encargamos de todo 🎉\n\nAgenda tu fiesta por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #CumpleañosIncredible",
     "imagen": "piezas/2026-12-03-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-04-viernes-navideno-30s",
@@ -514,18 +525,18 @@
     "titulo": "¡Viernes navideño en familia! (Semana 1 · retro años 60)",
     "copy": "¡Viernes navideño en familia! 🎄🍕\n\nComer y jugar de lunes a viernes de 1:00 a 8:00 pm: buffet ilimitado y +100 juegos para empezar el fin de semana con todo.\n\nTe esperamos 🎉\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #ViernesEnFamilia",
     "imagen": "piezas/2026-12-04-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
-    "id": "2026-12-04-aviso-domingo-13-apertura-2pm",
+    "id": "2026-12-04-christmas-fest",
     "fecha": "2026-12-04",
-    "hora": "18:00",
+    "hora": "12:18",
     "red": "Facebook / Instagram",
     "formato": "Post",
-    "titulo": "Aviso: domingo 13 de diciembre abrimos a las 2:00 pm",
-    "copy": "📢 ¡Aviso navideño!\n\nEl domingo 13 de diciembre abrimos a las 2:00 pm. Te esperamos con todo listo para jugar 🎄🎮\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua",
-    "imagen": "piezas/2026-12-04-aviso-domingo-13-apertura-2pm.jpg",
-    "estado": "por aprobar"
+    "titulo": "Incredible Christmas Fest: jueves 10 de diciembre",
+    "copy": "🎄✨ ¡Llega el INCREDIBLE CHRISTMAS FEST! ✨🎄\n\nLa Navidad se vive en grande en Incredible Pizza 🎅🍕 Aparta la fecha: jueves 10 de diciembre, un día lleno de magia, diversión y sorpresas para disfrutar en familia.\n\n🎭 Show navideño a las 5:00 PM\n🎁 Dinámicas con premios\n🎅 Botargas navideñas\n📸 Sets navideños para tus mejores fotos\n\n🎅 ¡PROMOCIÓN NAVIDEÑA! Durante todo diciembre, si vienes con tu gorrito navideño, ¡te regalamos una atracción gratis! 🎟️\n\n📍 Periférico de la Juventud 6506, Chihuahua\n📲 WhatsApp: (614) 221-8487\n\nEtiqueta a quien se lanza contigo 👇\n\n*Promoción válida únicamente en la compra de un paquete Come y Juega. La atracción gratis aplica solo para la persona que porte el gorrito y se abona a su tarjeta de juego. No incluye tarjeta de juego adicional. Válida solo en Incredible Pizza Chihuahua hasta el 30 de diciembre de 2026. Aplican restricciones.\n\n#NavidadIncredible #ChristmasFest #IncrediblePizza #Chihuahua #NavidadEnFamilia",
+    "imagen": "piezas/2026-12-04-christmas-fest.jpg",
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-07-convivio-navideno-cuaderno",
@@ -536,7 +547,7 @@
     "titulo": "¡Convivio navideño! Eventos escolares (Semana 2 · cartel serigrafiado)",
     "copy": "¡Llegó el convivio navideño! 🎒🎄\n\nCelebren con todo el grupo en Incredible: buffet ilimitado, +100 juegos y Go Karts, con espacios para que nadie se quede fuera.\n\nCotiza el convivio de tu escuela por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #ConvivioNavideño",
     "imagen": "piezas/2026-12-07-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-08-buffet-kawaii-navidad",
@@ -547,7 +558,18 @@
     "titulo": "El campeón del buffet (Semana 2 · cartel serigrafiado)",
     "copy": "En Navidad, aquí nadie se queda con hambre 🍕🎄\n\nBuffet ilimitado para todas las edades: sírvete las veces que quieras y sigue la diversión en +100 juegos 🎮\n\n¿Quién es el campeón del buffet en tu familia? 👇\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #BuffetIlimitado",
     "imagen": "piezas/2026-12-08-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
+  },
+  {
+    "id": "2026-12-08-aviso-domingo-13-apertura-2pm",
+    "fecha": "2026-12-08",
+    "hora": "17:50",
+    "red": "Facebook / Instagram",
+    "formato": "Post",
+    "titulo": "Aviso: domingo 13 de diciembre abrimos a las 2:00 pm",
+    "copy": "📢 ¡Aviso navideño!\n\nEl domingo 13 de diciembre abrimos a las 2:00 pm. Te esperamos con todo listo para jugar 🎄🎮\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua",
+    "imagen": "piezas/2026-12-08-aviso-domingo-13-apertura-2pm.jpg",
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-09-posada-loteria",
@@ -558,7 +580,7 @@
     "titulo": "¡Posada estelar! Cabe todo el equipo (Semana 2 · cartel serigrafiado)",
     "copy": "¡Posada estelar! 🌟 La posada de tu empresa, en grande 🎄\n\nEn Incredible cabe todo el equipo: más de 1,000 personas por turno, espacios privados, buffet ilimitado y +100 juegos.\n\nCotiza tu posada por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #PosadasIncredibles",
     "imagen": "piezas/2026-12-09-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-10-glow-party-navidena-neon",
@@ -569,7 +591,7 @@
     "titulo": "Glow Party navideña (Semana 2 · cartel serigrafiado)",
     "copy": "Cumpleaños que brillan… ¡en Navidad! ✨🎄\n\nPregunta por la opción Glow Party para la fiesta en Incredible: animador incluido, buffet y juegos, desde 15 invitados.\n\nAgenda tu fiesta por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #GlowParty #CumpleañosIncredible",
     "imagen": "piezas/2026-12-10-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-11-revancha-navidena-lucha-libre",
@@ -580,7 +602,18 @@
     "titulo": "¡Gran revancha navideña! (Semana 2 · cartel serigrafiado)",
     "copy": "🏁 ¡GRAN REVANCHA NAVIDEÑA! 🏁\nPapá vs. La Abuela, función estelar en la pista de Go Karts 🏎️🎄\n\n¿Tú a quién le vas? 👇 Etiqueta a tu rival.\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #GoKarts",
     "imagen": "piezas/2026-12-11-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
+  },
+  {
+    "id": "2026-12-12-reel-navidad-rie-juega-diviertete",
+    "fecha": "2026-12-12",
+    "hora": "10:00",
+    "red": "Facebook / Instagram",
+    "formato": "Reel",
+    "titulo": "Ríe, juega, diviértete (promo del gorrito)",
+    "copy": "Ríe 😂 Juega 🎮 Diviértete 🎄\n\nLa Navidad Incredible se vive en familia… ¡y con gorrito! 🎅 Durante diciembre, si vienes con tu gorrito navideño, te regalamos una atracción gratis*.\n\n🕐 Sábado 12 de diciembre, de 12:00 a 8:00 pm.\n\nEtiqueta a quien viene contigo 👇\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n*Promoción válida únicamente en la compra de un paquete Come y Juega. La atracción gratis aplica solo para la persona que porte el gorrito y se abona a su tarjeta de juego. No incluye tarjeta de juego adicional. Válida solo en Incredible Pizza Chihuahua hasta el 30 de diciembre de 2026. Aplican restricciones.\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #PlanesEnChihuahua #DiversiónEnFamilia",
+    "imagen": "piezas/2026-12-12-reel-navidad-rie-juega-diviertete.jpg",
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-14-todavia-sin-posada-serigrafia",
@@ -591,7 +624,7 @@
     "titulo": "¿Todavía sin posada? (Semana 3 · postal pintada)",
     "copy": "¿Todavía sin posada? 📣 ¡Aún estás a tiempo!\n\nBuffet ilimitado, +100 juegos, espacios privados y facturación para tu equipo, tu familia o tus amigos.\n\nCotiza hoy por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #PosadasIncredibles",
     "imagen": "piezas/2026-12-14-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-15-lista-de-peperroni-colorear",
@@ -602,7 +635,7 @@
     "titulo": "La lista de Peperroni (Semana 3 · postal pintada)",
     "copy": "Peperroni ya revisó su lista de Navidad 📜✅\n\n✔️ Buffet ilimitado\n✔️ +100 juegos\n✔️ Go Karts\n✔️ Realidad virtual\n\nTodo listo para tu visita 🎄\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #ListaDeNavidad",
     "imagen": "piezas/2026-12-15-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-16-empiezan-las-posadas-alebrije",
@@ -613,7 +646,18 @@
     "titulo": "¡Empiezan las posadas! (Semana 3 · postal pintada)",
     "copy": "¡Empiezan las posadas! 🪅🎄 Del 16 al 24 de diciembre.\n\nCelébralas en familia o con tu equipo en Incredible: buffet ilimitado y +100 juegos.\n\n¿Ya tienes fecha? 👇\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #Posadas2026",
     "imagen": "piezas/2026-12-16-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
+  },
+  {
+    "id": "2026-12-16-reel-noticiero-posadas",
+    "fecha": "2026-12-16",
+    "hora": "18:00",
+    "red": "Facebook / Instagram",
+    "formato": "Reel",
+    "titulo": "IP News: las posadas ya comenzaron",
+    "copy": "🚨 ÚLTIMA HORA 🚨 ¡Las posadas navideñas en Incredible ya comenzaron! 🪅\n\nReporta Peperroni, en vivo desde el lugar de los hechos:\n🏍️ Papá lleva 40 minutos en el mismo juego.\n🍬 Se perdió la cuenta de los dulces.\n🎄 Nadie se quiere ir.\n\nArma la tuya con tu familia, tus amigos o tu equipo: buffet ilimitado y +100 juegos. Cotiza por WhatsApp 📲\n\n¿Quién de tu familia saldría en las noticias? 👇\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #PosadasIncredibles",
+    "imagen": "piezas/2026-12-16-reel-noticiero-posadas.jpg",
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-17-cierre-de-ano-equipo-50s",
@@ -624,7 +668,7 @@
     "titulo": "Cierre de año del equipo (Semana 3 · postal pintada)",
     "copy": "Cierre de año del equipo 🏁🎄\n\nUna integración de fin de año que sí querrán: carreras de Go Karts, buffet ilimitado, +100 juegos y espacios privados.\n\nSolicita información por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #IntegraciónDeFinDeAño",
     "imagen": "piezas/2026-12-17-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-18-se-acabaron-las-clases-pizarron",
@@ -635,7 +679,18 @@
     "titulo": "¡Se acabaron las clases! (Semana 3 · postal pintada)",
     "copy": "¡Se acabaron las clases! 🎒➡️🎮\n\nEmpieza el descanso con el plan más divertido: buffet ilimitado, +100 juegos y Go Karts.\n\nTe esperamos 🎄\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #VacacionesDeInvierno",
     "imagen": "piezas/2026-12-18-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
+  },
+  {
+    "id": "2026-12-18-reel-villancicos",
+    "fecha": "2026-12-18",
+    "hora": "18:00",
+    "red": "Facebook / Instagram",
+    "formato": "Reel",
+    "titulo": "Así suena la Navidad en Incredible",
+    "copy": "Así suena la Navidad en Incredible 🎶🎄\n\nUn botón por aquí, un golpe por allá y toda la familia en el mismo ritmo 🎮\n\n+100 juegos y buffet ilimitado para celebrar juntos.\n\n¿Quién de tu familia lleva el ritmo? Etiquétalo 👇\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #DiversiónEnFamilia",
+    "imagen": "piezas/2026-12-18-reel-villancicos.jpg",
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-19-sabado-navideno-esfera",
@@ -646,7 +701,7 @@
     "titulo": "Sábado navideño en familia (Semana 3 · postal pintada)",
     "copy": "Sábado navideño en familia ❄️🎄 Sábado 19 de diciembre.\n\nBuffet ilimitado y +100 juegos para todos, de 12:00 a 8:00 pm.\n\n¿Con quién vienes? 👇\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #SábadoEnFamilia",
     "imagen": "piezas/2026-12-19-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-21-y-ahora-que-hacemos-16bits",
@@ -657,7 +712,7 @@
     "titulo": "¿Y ahora qué hacemos? (Semana 4 · cuento ilustrado)",
     "copy": "¿Y ahora qué hacemos? 🎮 Nivel: vacaciones.\n\nBuffet, +100 juegos, Go Karts y realidad virtual: el mapa completo de diversión está en Incredible.\n\nTe esperamos 🎄\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #VacacionesDeInvierno",
     "imagen": "piezas/2026-12-21-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-22-cumpleanos-vacaciones-acuarela",
@@ -668,7 +723,18 @@
     "titulo": "Cumpleaños en vacaciones (Semana 4 · cuento ilustrado)",
     "copy": "Cumpleaños en vacaciones 🎂❄️\n\nAnimador incluido, buffet y juegos, desde 15 invitados. Nosotros nos encargamos de todo.\n\nAgenda tu fiesta por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #CumpleañosIncredible",
     "imagen": "piezas/2026-12-22-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
+  },
+  {
+    "id": "2026-12-22-reel-documental-familia",
+    "fecha": "2026-12-22",
+    "hora": "18:00",
+    "red": "Facebook / Instagram",
+    "formato": "Reel",
+    "titulo": "Documental: la familia en su hábitat natural",
+    "copy": "En diciembre, la familia emprende la migración hacia su hábitat natural… 🎥🌿 (súbele al volumen 🔊)\n\n🧔 El padre llega primero y reclama su territorio.\n👀 La madre observa. Siempre observa.\n🏀 Las crías juegan sin descanso.\n\n¿Ya avistaste a esta especie en tu casa? Etiquétala 👇\n\nBuffet ilimitado, +100 juegos y Go Karts para estas vacaciones 🍕🎮\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #VacacionesDeInvierno",
+    "imagen": "piezas/2026-12-22-reel-documental-familia.jpg",
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-23-manana-es-nochebuena-postal",
@@ -679,7 +745,7 @@
     "titulo": "Mañana es Nochebuena (Semana 4 · cuento ilustrado)",
     "copy": "Mañana es Nochebuena 🎄✨\n\nAntes de la cena, un último plan en familia: buffet ilimitado y +100 juegos.\n\nTe esperamos 🎁\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #Nochebuena",
     "imagen": "piezas/2026-12-23-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-24-feliz-nochebuena-gouache",
@@ -690,7 +756,18 @@
     "titulo": "¡Feliz Nochebuena! (Semana 4 · cuento ilustrado)",
     "copy": "¡Feliz Nochebuena! 🎄🌙\n\nQue esta noche esté llena de abrazos, risas y familia.\n\nCon cariño, Peperroni y todo el equipo Incredible ❤️\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #FelizNochebuena",
     "imagen": "piezas/2026-12-24-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
+  },
+  {
+    "id": "2026-12-24-reel-peperroni-trineo",
+    "fecha": "2026-12-24",
+    "hora": "18:00",
+    "red": "Facebook / Instagram",
+    "formato": "Reel",
+    "titulo": "Peperroni llega en trineo (Nochebuena)",
+    "copy": "Si esta noche ves pasar un trineo con orejas muy grandes… tranquilo, es Peperroni 🛷✨\n\nYa trae los regalos, los renos y muchas ganas de saludarte.\n\n¡Feliz Nochebuena de parte de toda la familia Incredible! 🎄❤️\n\nDéjale un 🎅 si lo viste pasar por tu casa 👇\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #FelizNochebuena",
+    "imagen": "piezas/2026-12-24-reel-peperroni-trineo.jpg",
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-25-feliz-navidad-sueter",
@@ -701,7 +778,7 @@
     "titulo": "¡Feliz Navidad! (Semana 4 · cuento ilustrado)",
     "copy": "¡Feliz Navidad! 🎄🎁\n\nGracias por hacer de cada visita un recuerdo increíble. Les deseamos una Navidad llena de diversión en familia.\n\nPeperroni y todo el equipo Incredible ❤️\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #FelizNavidad",
     "imagen": "piezas/2026-12-25-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-26-despues-del-recalentado-manga",
@@ -712,7 +789,7 @@
     "titulo": "Después del recalentado, a jugar (Semana 4 · cuento ilustrado)",
     "copy": "Papá: “A mí esto no me asusta” 😎\nPapá, 3 segundos después: ¡AAAH! 😱\n\nDespués del recalentado, a jugar: realidad virtual, Go Karts y +100 juegos en Incredible 🥽🎄\n\nSábado 26 de diciembre, de 12:00 a 8:00 pm.\n\nEtiqueta a quien grita así 👇\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #RealidadVirtual",
     "imagen": "piezas/2026-12-26-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-28-100-juegos-vacaciones-pixel",
@@ -723,7 +800,7 @@
     "titulo": "+100 juegos en vacaciones (Semana 5 · art déco)",
     "copy": "🎮 NIVEL NAVIDAD desbloqueado 🎄\n\n+100 juegos, buffet ilimitado, realidad virtual y Go Karts para cada día de vacaciones.\n\nPRESS START 🕹️\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #VacacionesDeInvierno",
     "imagen": "piezas/2026-12-28-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-29-tu-cumple-de-enero-calendario",
@@ -734,7 +811,7 @@
     "titulo": "Tu cumple de enero (Semana 5 · art déco)",
     "copy": "¿Tu cumple es en enero? 📅🎂 ¡Aparta ya la fecha!\n\nAnimador incluido, buffet y juegos, desde 15 invitados.\n\nAgenda tu fiesta por WhatsApp 📲\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #CumpleañosIncredible",
     "imagen": "piezas/2026-12-29-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-30-ultimo-plan-del-ano-galletas",
@@ -745,7 +822,18 @@
     "titulo": "El último plan del año (Semana 5 · art déco)",
     "copy": "El último plan del año ✨🎄\n\nDespide el 2026 con risas, juegos y buffet ilimitado en familia.\n\nTe esperamos ✨\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #FinDeAño",
     "imagen": "piezas/2026-12-30-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
+  },
+  {
+    "id": "2026-12-30-reel-puntuacion-2026",
+    "fecha": "2026-12-30",
+    "hora": "18:00",
+    "red": "Facebook / Instagram",
+    "formato": "Reel",
+    "titulo": "Puntuación 2026: ¡reto 2027 aceptado!",
+    "copy": "Puntuación final 2026 🕹️ (según nuestros cálculos nada científicos 😂)\n\n🎮 Minutos jugados: muchísimos.\n👩 Mamá diciendo “ya vámonos”: miles de veces.\n🧒 Niños diciendo “un ratito más”: el doble.\n\n¿Superar el récord en 2027? ¡Reto aceptado! 🏆\n\n¿Cuántos “un ratito más” escuchaste tú este año? 👇\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#IncrediblePizzaChihuahua #NavidadIncredible #Chihuahua #FinDeAño #RetoAceptado",
+    "imagen": "piezas/2026-12-30-reel-puntuacion-2026.jpg",
+    "estado": "aprobada"
   },
   {
     "id": "2026-12-31-gracias-por-este-ano-art-deco",
@@ -756,6 +844,6 @@
     "titulo": "¡Gracias por este año! (Semana 5 · art déco)",
     "copy": "¡Gracias por este año! 🎉✨\n\nNos vemos en 2027 para seguir jugando en familia. ¡Feliz Año Nuevo!\n\nPeperroni y todo el equipo Incredible ❤️\n\n📍 Periférico de la Juventud 6506, Chihuahua, Chih.\n📲 WhatsApp (614) 221-8487\n\n#NavidadIncredible #IncrediblePizzaChihuahua #Chihuahua #FelizAñoNuevo",
     "imagen": "piezas/2026-12-31-navidad-v4.jpg",
-    "estado": "por aprobar"
+    "estado": "aprobada"
   }
 ]
