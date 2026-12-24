@@ -352,7 +352,7 @@ body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-s
       <h2 class="ip-sec" id="cal-titulo">—</h2>
       <button class="ip-nav" id="cal-next" aria-label="Mes siguiente">›</button>
     </div>
-    <div class="ip-cal-ley"><span><i class="k-ok"></i>Pieza aprobada</span><span><i class="k-plan"></i>Propuesta de contenido (por aprobar)</span></div>
+    <div class="ip-cal-ley"><span><i class="k-ok"></i>Pieza aprobada</span></div>
     <div class="ip-cal" id="cal"></div>
     <h2 class="ip-sec" id="piezas-titulo">Piezas del mes</h2>
     <div class="ip-piezas" id="piezas"></div>
@@ -681,7 +681,7 @@ body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-s
     $('cal-titulo').textContent = MESL[mo - 1] + ' ' + y;
     $('piezas-titulo').textContent = 'Piezas de ' + MESL[mo - 1];
     const piezas = state.piezas.map((p, i) => Object.assign({ _i: i }, p))
-      .filter((p) => p && typeof p.fecha === 'string' && p.fecha.slice(0, 7) === ym)
+      .filter((p) => p && p.estado === 'aprobada' && typeof p.fecha === 'string' && p.fecha.slice(0, 7) === ym)
       .sort((a, b) => a.fecha.localeCompare(b.fecha) || String(a.hora || '').localeCompare(String(b.hora || '')));
     const porDia = new Map(); piezas.forEach((p) => { if (!porDia.has(p.fecha)) porDia.set(p.fecha, []); porDia.get(p.fecha).push(p); });
     const tienePieza = (f) => (porDia.get(f) || []).some((p) => !/^anotaci/i.test(p.formato || ''));
