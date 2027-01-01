@@ -789,5 +789,25 @@
   "hasta": "2026-12-28",
   "corte": "2026-12-28",
   "fuente": "Meta Ads: consulta acumulada por corte"
+ },
+ "2027-01-07": {
+  "inversion": 0,
+  "impresiones": 0,
+  "alcance": 0,
+  "frecuencia": null,
+  "cpm": null,
+  "alcance_walkin": null,
+  "walkin_tipo": null,
+  "walkin_campanas": "",
+  "mensajes": 0,
+  "inversion_ws": 0,
+  "cpl": null,
+  "seguidores_fb": 0,
+  "seguidores_ig": 0,
+  "seguidores": 0,
+  "desde": "2027-01-01",
+  "hasta": "2027-01-01",
+  "corte": "2027-01-07",
+  "fuente": "Meta Ads: consulta acumulada por corte"
  }
 }
