@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 06:57",
+ "actualizado": "2027-01-02 06:56",
  "meses": [
   {
    "inversion": 9999.71,
@@ -1047,8 +1047,8 @@
    ]
   },
   {
-   "inversion": 19652.64,
-   "impresiones": 2348893,
+   "inversion": 19653.15,
+   "impresiones": 2348996,
    "alcance": 731750,
    "frecuencia": 3.21,
    "cpm": 8.37,
@@ -1056,11 +1056,11 @@
    "walkin_tipo": "campaña walk-in",
    "walkin_campanas": "IP | Impressions and Reach",
    "mensajes": 593,
-   "inversion_ws": 13177.54,
+   "inversion_ws": 13178.05,
    "cpl": 22.22,
    "seguidores_fb": 31,
-   "seguidores_ig": 34,
-   "seguidores": 65,
+   "seguidores_ig": 35,
+   "seguidores": 66,
    "mes": "2026-12-01",
    "hasta": "2026-12-31",
    "d_inversion": 0.008,
